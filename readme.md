@@ -1,6 +1,6 @@
 # **Riad Ahmed Anonto's Academic Portfolio Website**
 
-## [Demo 🔗](https://nextjs-academic-theme.vercel.app/)
+## [Demo 🔗](https://anonto-riad.vercel.app/)
 
 > A personal academic portfolio website for **Riad Ahmed Anonto**, built with **Tailwind CSS** and **Next.js**. Focused on **performance**, **accessibility (a11y)**, and **privacy** 🚀.
 
