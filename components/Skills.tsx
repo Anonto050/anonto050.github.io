@@ -32,7 +32,7 @@ const Skills = (): JSX.Element => {
 
       <div
         className="
-          rounded-xl border p-4
+          rounded-xl border p-2
           border-gray-200 bg-transparent hover:shadow-sm transition-shadow
           dark:border-gray-700 dark:hover:shadow-none
         "

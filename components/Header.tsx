@@ -15,7 +15,7 @@ const Header = ({ mounted, resolvedTheme, setTheme, scrolled }: HeaderProps): JS
     <header
       className={`z-10 pt-10 pb-1 mb-10 pl-0 top-0 right-0 left-0 transition border-b ${scrolled ? 'border-gray-400' : 'bg-transparent border-transparent'} sticky w-screen backdrop-filter backdrop-blur-md`}
     >
-      <div className="h-0 pb-9 pl-5 max-w-7xl w-full flex items-center justify-between mx-auto">
+      <div className="h-0 pb-6 px-4 max-w-6xl w-full flex items-center justify-between mx-auto">
         {/* Logo */}
         <Link href="/">
           <Image

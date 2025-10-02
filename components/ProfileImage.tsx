@@ -7,8 +7,8 @@ const ProfileImage = (): JSX.Element => {
       src="/images/anonto.jpg"
       draggable={false}
       alt="My profile image"
-      width={300}
-      height={300}
+      width={250}
+      height={250}
     />
   );
 };

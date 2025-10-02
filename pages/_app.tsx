@@ -26,10 +26,7 @@ export default function App({ Component, pageProps }: AppProps) {
       </Head>
 
       <Layout>
-        {/* wider content area */}
-        <main className="flex flex-col m-auto leading w-full max-w-7xl items-start px-6">
-          <Component {...pageProps} />
-        </main>
+        <Component {...pageProps} />
       </Layout>
     </ThemeProvider>
   );
