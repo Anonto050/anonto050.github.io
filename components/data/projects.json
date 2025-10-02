@@ -1,25 +1,48 @@
 [
-    {
-        "title": "Quidditch Seeker SDK",
-        "description": "A tool help you practice Quidditch Cup Champion",
-        "img": "/images/projects/rules.png"
-    },
-
-    {
-        "title": "Quidditch Seeker Tool",
-        "description": "A tool help you win Quidditch Cup Champion",
-        "img": "/images/projects/quidditch.png"
-    },
-
-    {
-        "title": "Quidditch Seeker SDK",
-        "description": "A tool help you practice Quidditch Cup Champion",
-        "img": "/images/projects/rules.png"
-    },
-
-    {
-        "title": "Quidditch Seeker Tool",
-        "description": "A tool help you win Quidditch Cup Champion",
-        "img": "/images/projects/quidditch.png"
-    }
+  {
+    "title": "FluentAI",
+    "subtitle": "An AI-powered Immersive Language Learning Platform",
+    "img": "/images/projects/fluentai.png",
+    "tech": ["Next.js", "Java Spring Boot", "GPT-3.5 Turbo", "GPT-4 Turbo", "Azure Computer Vision", "ElevenLabs", "Three.js"],
+    "description": "A multimodal platform for reading, writing, speaking, and listening practice with accessibility-first features.",
+    "bullets": [
+      "Built with Next.js (frontend) and Java Spring Boot (backend) with clean API boundaries.",
+      "Handwriting recognition via Azure Computer Vision; speech-to-text and TTS using ElevenLabs.",
+      "Interactive learning on PDFs/images and a 3D classroom experience using Three.js.",
+      "Deployed ML features for accessibility (e.g., sign language recognition, Vision Pal)."
+    ],
+    "links": [
+      { "name": "[GitHub]", "url": "https://github.com/Anonto050/fluentai" }
+    ]
+  },
+  {
+    "title": "CineConnect",
+    "subtitle": "A Comprehensive Web Platform for Cinema Enthusiasts",
+    "img": "/images/projects/cineconnect.png",
+    "tech": ["Next.js", "Express.js", "Node.js", "Supabase PostgreSQL", "WebSockets"],
+    "description": "Social + marketplace hub for movies with profiles, forums, reviews, real-time messaging, and theater discovery.",
+    "bullets": [
+      "Profiles, movie pages, forums, and review system with upvotes/downvotes.",
+      "Google Location API for nearby theaters and showtimes; marketplace for movie merchandise.",
+      "Real-time messaging and notifications to boost engagement."
+    ],
+    "links": [
+      { "name": "[GitHub]", "url": "https://github.com/Anonto050/CineConnect-Ultimate-Movie-Enthusiasts-Hub" }
+    ]
+  },
+  {
+    "title": "Vaxhub",
+    "subtitle": "Online Vaccination System (BUET CSE FEST - DevOps Hackathon 2023)",
+    "img": "/images/projects/vaxhub.png",
+    "tech": ["Jest", "Supertest", "GitHub Actions", "Docker", "Kubernetes", "Prometheus", "Grafana"],
+    "description": "CI/CD-driven vaccination platform emphasizing testing, containerization, orchestration, and monitoring.",
+    "bullets": [
+      "Unit tests with Jest; API tests with Supertest; CI/CD via GitHub Actions for tests, Docker builds, and registry pushes.",
+      "Dockerized services; Kubernetes deployments and cluster management (kubectl).",
+      "Continuous monitoring with Prometheus and Grafana dashboards."
+    ],
+    "links": [
+      { "name": "[GitHub]", "url": "https://github.com/Anonto050/vaxhub" }
+    ]
+  }
 ]

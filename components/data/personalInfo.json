@@ -1,41 +1,77 @@
 {
-    "title": "Harry Potter",
-    "name": "Harry James Potter",
-    "domain":"https://nextjs-academic-theme.vercel.app/",
-    "copyright":"harrypotter.me",
+    "name": "Riad Ahmed Anonto",
+    "domain": "https://riad-anonto.vercel.app/",
+    "copyright": "riad-anonto.me",
     "socialMedia": {
         "Twitter": "https://twitter.com/",
-        "LinkedIn": "https://www.linkedin.com/",
-        "GoogleScholar": "https://scholar.google.com/"
+        "LinkedIn": "https://www.linkedin.com/in/riad-ahmed-anonto/",
+        "GoogleScholar": "https://scholar.google.com/citations?user=5d3bDoAAAAAJ",
+        "GitHub": "https://github.com/anonto050",
+        "Mail": "mailto:riadahmedanonto355@gmail.com"
     },
     "about": {
-        "year": "7th-year",
+        "year": "recent Computer Science graduate",
         "department": {
-            "name": "Gryffindor",
-            "link": "https://harrypotter.fandom.com/wiki/Gryffindor"
+            "name": "Computer Science & Engineering",
+            "link": "https://www.buet.ac.bd"
         },
         "college": {
-            "name": "Hogwarts School of Witchcraft and Wizardry",
-            "link": "https://harrypotter.fandom.com/wiki/Hogwarts_School_of_Witchcraft_and_Wizardry"
+            "name": "Bangladesh University of Engineering and Technology (BUET)",
+            "link": "https://www.buet.ac.bd"
         },
         "advisor": {
-            "name": "Albus Dumbledor",
-            "link": "https://harrypotter.fandom.com/wiki/Albus_Dumbledore"
+            "name": "Dr. Shohrab Hossain",
+            "link": "https://mshohrabhossain.buet.ac.bd/"
         },
-        "email": "harrypotter AT MyUniversity",
-        "interest": "Defense against Dark Arts Spell; Dark Creatures"
+        "email": "riadahmedanonto355@gmail.com",
+        "interest": "Machine Learning, AI, Cybersecurity, and Privacy"
     },
-    "love": "https://harrypotter.fandom.com/wiki/James_and_Lily_Potter",
+    "workExperience": [
+    {
+      "companyName": "Therap BD Ltd.",
+      "link": "https://www.therapbd.com/",
+      "jobTitle": "Associate Software Engineer",
+      "startDate": "April 2025",
+      "endDate": "Present",
+      "location": "Dhaka, Bangladesh",
+      "responsibilities": "Worked on the auth server, addressing core security issues, improving platform-wide message queues, and enhancing scalability."
+    }
+],
     "education": [
-        {
-            "name": "The Auror Department(2007-2008, Visiting Scholar)",
-            "link": "https://harrypotter.fandom.com/wiki/British_Auror_Office"
-        },
-        {
-            "name": "Hogwarts Primary University(1911-1988, Bachelor's in Magic)",
-            "link": "https://harrypotter.fandom.com/wiki/Hogwarts_School_of_Witchcraft_and_Wizardry"
-        }
-    ]
-
-
+    {
+      "name": "Bangladesh University of Engineering and Technology (BUET)",
+      "link": "https://www.buet.ac.bd",
+      "cgpa": "3.83/4.0",
+      "startDate": "February 2020",
+      "endDate": "March 2025",
+      "notableCourses": "Computer Security, Machine Learning, Artificial Intelligence, Data Structures and Algorithms, Software Engineering, Object Oriented Programming, Computer Networks"
+    },
+    {
+      "name": "Notre Dame College",
+      "link": "https://ndc.edu.bd",
+      "startDate": "2017",
+      "endDate": "2019",
+      "notableCourses": "Physics, Mathematics, Computer Science"
+    }
+  ],
+  "news": [
+    {
+      "date": "August, 2025",
+      "update": "Undergraduate Thesis titled 'Identifying and Addressing User-Level Security Issues in Smart Homes Using Smaller LLMs' published at the 2025 Privacy, Security, and Trust (PST 2025) conference. The paper was accepted with an acceptance rate of 26%.",
+      "link": "https://pstnet.ca/pst2025/acceptedpapers.html",
+      "linkText": "Read More"
+    },
+    {
+      "date": "February, 2025",
+      "update": "First runners up in the IEEE Signal Processing Cup 2025. Team Straw Hats defeated over 100 teams from around the world at the DFWild Cup in deepfake detection.",
+      "link": "https://2025.ieeeicassp.org/sp-cup",
+      "linkText": "View Results"
+    },
+    {
+      "date": "December, 2024",
+      "update": "Recipient of the Richard E. Merwin Award for exceptional academic and professional potential.",
+      "link": "https://www.computer.org/volunteering/awards/scholarships/merwin/merwin-winners",
+      "linkText": "Award Details"
+    }
+  ]
 }

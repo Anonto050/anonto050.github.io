@@ -1,0 +1,6 @@
+{
+  "languages": ["C/C++", "Java", "Python", "JavaScript", "TypeScript", "x86 Assembly", "SQL", "Bash"],
+  "tools": ["Git", "Docker", "GitHub Projects & Actions", "Postman", "DigitalOcean", "Azure"],
+  "frameworks": ["Node.js", "Express", "Spring Boot", "React", "Next.js", "Material UI", "PyTorch", "TensorFlow", "scikit-learn", "Pandas", "Matplotlib"],
+  "databases": ["Oracle", "PostgreSQL", "Supabase"]
+}

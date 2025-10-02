@@ -30,7 +30,7 @@ const Layout = ({children}: Props): JSX.Element => {
 	return (
 		<>
 			<Header mounted = {mounted} resolvedTheme = {resolvedTheme} setTheme = {setTheme} scrolled = {scrolled}/>
-			<main>{children}</main>
+			<main className="w-full px-8">{children}</main>
 			<Footer/>
 		</>
 	);

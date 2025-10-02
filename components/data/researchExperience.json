@@ -1,0 +1,64 @@
+{
+  "ongoing": [
+    {
+      "title": "Semantic Confusion Metrics for Safety-Tuned LLMs",
+      "supervisors": [
+        { "name": "Dr. Ch. Md. Rakin Haider", "url": "https://cse.buet.ac.bd/faculty/faculty_detail/rakinhaider" }
+      ],
+      "venue": "LLM Safety Metrics",
+      "status": "Ongoing Research",
+      "description": "Designing a neighborhood-conditioned, token-level metric suite (CI/CR/CD) that uses FAISS-retrieved accepted neighbors and signals—token drift, probability shift, perplexity gap—to expose local false-refusal contradictions and quantify defense–utility trade-offs.",
+      "links": []
+    },
+    {
+      "title": "Leakage at the Boundary: Latent Space Prompt Interpolation Attacks on Public T2I Models",
+      "supervisors": [
+        { "name": "Dr. Md Rizwan Parvez", "url": "https://rizwan09.github.io" }
+      ],
+      "venue": "Generative Safety / Diffusion",
+      "status": "Ongoing Research",
+      "description": "Investigating latent space interpolation attacks on diffusion models (Stable Diffusion, SDXL) to study how banned concepts emerge between safe and unsafe prompts; benchmarking leakage detection via CLIP, prompt inversion, autoencoders, and human evaluation.",
+      "links": []
+    }
+  ],
+  "completed": [
+    {
+      "title": "Undergraduate Thesis: Identifying and Addressing User-level Security Concerns in Smart Homes Utilizing “Smaller” LLMs",
+      "supervisors": [
+        { "name": "Dr. Md. Shohrab Hossain", "url": "https://mshohrabhossain.buet.ac.bd" },
+        { "name": "Dr. Suryadipta Majumdar", "url": "https://users.encs.concordia.ca/~majumdar" }
+      ],
+      "venue": "Privacy, Security and Trust (PST) 2025",
+      "status": "Accepted",
+      "acceptance": "Acceptance Rate: 26%",
+      "description": "Built a novel dataset of real-world user concerns from public forums around smart home IoT. Fine-tuned T5/Flan-T5 for a targeted QA system; achieved 89.77% validation improvement in domain-specific answering. Used LDA to surface prevalent concerns and synthetic data to enrich coverage.",
+      "links": [
+        { "name": "[paper]", "url": "https://arxiv.org/abs/2509.19485" }
+      ]
+    },
+    {
+      "title": "DFCon: Attention-Driven Supervised Contrastive Learning for Robust Deepfake Detection (1st Runners Up, IEEE Signal Processing Cup 2025)",
+      "supervisors": [
+        { "name": "Dr. Mohammad Saifur Rahman", "url": "https://scholar.google.com/citations?user=9d52x-cAAAAJ&hl=en" }
+      ],
+      "venue": "ICASSP 2026",
+      "status": "Under Review",
+      "description": "Trained on eight DeepFakeBench datasets; added synthetic data via diffusion/GAN/VAE. Fine-tuned MaxViT, CoAtNet, and EVA-02 with supervised contrastive + focal loss. Multi-stage pipeline (backbone → classifier → majority vote) reached 95.83% validation accuracy and handled class imbalance.",
+      "links": [
+        { "name": "[paper]", "url": "https://arxiv.org/abs/2501.16704" }
+      ]
+    },
+    {
+      "title": "Align Where the Words Look: Cross-Attention-Guided Patch Alignment with Contrastive and Transport Regularization for Bengali Captioning",
+      "supervisors": [
+        { "name": "Dr. Mohammad Saifur Rahman", "url": "https://scholar.google.com/citations?user=9d52x-cAAAAJ&hl=en" }
+      ],
+      "venue": "WACV 2026",
+      "status": "Under Review",
+      "description": "Compute-aware pipeline: frozen MaxViT encoder + mBART-50 Bengali-native decoder bridged with linear+LayerNorm. Proposed tri-loss: PAL (patch alignment), InfoNCE, Sinkhorn OT. Built EN–BN corpus and 110k bilingual-prompted synthetic images; SOTA on low-resource Bengali captioning (BLEU-4 12.29, METEOR 27.98, BERTScore-F1 71.20) with 41% domain-gap reduction and single-GPU training.",
+      "links": [
+        { "name": "[paper]", "url": "https://arxiv.org/abs/2509.18369" }
+      ]
+    }
+  ]
+}

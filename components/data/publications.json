@@ -1,106 +1,35 @@
 [
-	{
-		"id": 5,
-		"author": "P.Harry, A.Dumbledor",
-		"title": "Towards Generalized Defensing Against the Dark Arts Spells",
-		"conference": "In Proc of ACM Conference of Magic, Hogwarts Owlery, England.",
-		"links": [
-			{
-				"name": "pdf",
-				"url": ""
-			},
-			{
-				"name": "slides",
-				"url": ""
-			},
-			{
-				"name": "video",
-				"url": ""
-			}
-		]
-	},
-
-	{
-		"id": 4,
-		"author": "P.Harry, A.Dumbledor",
-		"title": "Rethinking Defensing Against the Dark Arts Spells",
-		"conference": "In Proc of ACM Conference of Magic, Hogwarts Owlery, England.",
-		"links": [
-			{
-				"name": "pdf",
-				"url": ""
-			},
-			{
-				"name": "slides",
-				"url": ""
-			},
-			{
-				"name": "video",
-				"url": ""
-			}
-		]
-	},
-
-	{
-		"id": 3,
-		"author": "P.Harry, A.Dumbledor",
-		"title": "Pushing the Limits of Defensing Against the Dark Arts Spells",
-		"conference": "In Proc of ACM Conference of Magic, Hogwarts Owlery, England.",
-		"links": [
-			{
-				"name": "pdf",
-				"url": ""
-			},
-			{
-				"name": "slides",
-				"url": ""
-			},
-			{
-				"name": "video",
-				"url": ""
-			}
-		]
-	},
-
-	{
-		"id": 2,
-		"author": "P.Harry, A.Dumbledor",
-		"title": "Defensing Against the Dark Arts Spells based on Reductor Curse",
-		"conference": "In Proc of ACM Conference of Magic, Hogwarts Owlery, England.",
-		"links": [
-			{
-				"name": "pdf",
-				"url": ""
-			},
-			{
-				"name": "slides",
-				"url": ""
-			},
-			{
-				"name": "video",
-				"url": ""
-			}
-		]
-	},
-
-	{
-		"id": 1,
-		"author": "P.Harry, A.Dumbledor",
-		"title": "A Survey of Defensing Against the Dark Arts Spells",
-		"conference": "In Proc of ACM Conference of Magic, Hogwarts Owlery, England.",
-		"links": [
-			{
-				"name": "pdf",
-				"url": ""
-			},
-			{
-				"name": "slides",
-				"url": ""
-			},
-			{
-				"name": "video",
-				"url": ""
-			}
-		]
-	}
+  {
+    "author": "Riad Ahmed Anonto, Dr. Md. Shohrab Hossain, Dr. Suryadipta Majumdar",
+    "title": "Identifying and Addressing User-Level Security Concerns in Smart Homes Using Smaller LLMs",
+    "conference": "Accepted at PST 2025 (Acceptance Rate: 26%)",
+    "links": [
+      {
+        "url": "https://arxiv.org/abs/2509.19485",
+        "name": "[Paper]"
+      }
+    ]
+  },
+  {
+    "author": "Riad Ahmed Anonto, Dr. Mohammad Saifur Rahman",
+    "title": "DFCon: Attention-Driven Supervised Contrastive Learning for Robust Deepfake Detection (1st Runners Up, IEEE Signal Processing Cup 2025)",
+    "conference": "Under Review at ICASSP 2026",
+    "links": [
+      {
+        "url": "https://arxiv.org/abs/2501.16704",
+        "name": "[Paper]"
+      }
+    ]
+  },
+  {
+    "author": "Riad Ahmed Anonto, Dr. Mohammad Saifur Rahman",
+    "title": "Align Where the Words Look: Cross-Attention-Guided Patch Alignment with Contrastive and Transport Regularization for Bengali Captioning",
+    "conference": "Under Review at WACV 2026",
+    "links": [
+      {
+        "url": "https://arxiv.org/abs/2509.18369",
+        "name": "[Paper]"
+      }
+    ]
+  }
 ]

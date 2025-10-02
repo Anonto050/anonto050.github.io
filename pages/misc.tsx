@@ -1,6 +1,9 @@
 import {useState} from 'react';
 import {NextPage} from 'next';
 import {Audio} from 'react-loader-spinner';
+import Achievements from '../components/Achievements';
+import Leadership from '../components/Leadership';
+import Skills from '../components/Skills';
 
 
 const Style={
@@ -14,8 +17,9 @@ const Misc: NextPage<unknown> = () => {
 
     return (
         <div className="items-center">
-            TBD
-            {/*<a class="twitter-timeline" width="280" height="300" href="https://twitter.com/jk_rowling?ref_src=twsrc%5Etfw">Tweets by jk_rowling</a> {<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>}*/}
+            <Achievements />
+            <Leadership />
+            <Skills />
         </div>
     );
 };

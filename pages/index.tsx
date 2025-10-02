@@ -1,18 +1,35 @@
-import {NextPage} from 'next';
+import { useState, useEffect } from 'react';
 
 import About from '../components/About';
-import PublicationList from '../components/PublicationList';
-import Teaching from '../components/Teaching';
 import Education from '../components/Education';
+import WorkExperience from '../components/WorkExperience';
+import News from '../components/News';
+import ResearchExperience from '../components/ResearchExperience';
+import Achievements from '../components/Achievements';
+import Leadership from '../components/Leadership';
+import Skills from '../components/Skills';
 
+const Index = () => {
+  const [mounted, setMounted] = useState(false);
 
-const Index: NextPage<unknown> = () => (
+  useEffect(() => {
+    setMounted(true);
+  }, []);
+
+  if (!mounted) return null;
+
+  return (
     <>
-        <About/>
-        <PublicationList/>
-        <Teaching/>
-        <Education/>
+      <About />
+      <News />
+      <ResearchExperience />
+      <WorkExperience />
+      <Education />
+      <Achievements />
+      <Leadership />
+      <Skills />
     </>
-);
+  );
+};
 
 export default Index;

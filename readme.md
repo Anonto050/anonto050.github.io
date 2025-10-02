@@ -1,72 +1,144 @@
-# NextJS Academic Theme
+# **Riad Ahmed Anonto's Academic Portfolio Website**
 
-## [Demo🔗](https://nextjs-academic-theme.vercel.app/)
-> A simple academic personal website, built with Tailwind CSS and Next.js, focused on performance, a11y and privacy 🚀
+## [Demo 🔗](https://nextjs-academic-theme.vercel.app/)
 
+> A personal academic portfolio website for **Riad Ahmed Anonto**, built with **Tailwind CSS** and **Next.js**. Focused on **performance**, **accessibility (a11y)**, and **privacy** 🚀.
+
+---
 
 ## Highlights
 
-- Built with:
-    - [Next.js](https://nextjs.org/) (Thereby, hosting on [Vercel](https://vercel.com) is recommended. FREE)
-        - Written in [TypeScript](https://nextjs.org/docs/pages/building-your-application/configuring/typescript) [![XO code style](https://img.shields.io/badge/code_style-XO-5ed9c7.svg)](https://github.com/xojs/xo)
-    - [Tailwind CSS](https://tailwindcss.com/)
-- **Easy customization** - edit the data in components/data/*.json without altering the code.
-- **Accessible** - follows [WAI-ARIA](https://developer.mozilla.org/en-US/docs/Learn/Accessibility/WAI-ARIA_basics).
-- **Responsive** - uses latest CSS features and looks great on all devices.
-- Optimized SEO
-- Traffic tracking by Google Analytics
+* **Built with**:
+
+  * [Next.js](https://nextjs.org/) – recommended for **Vercel** hosting (free tier available).
+  * Written in [TypeScript](https://nextjs.org/docs/pages/building-your-application/configuring/typescript) [![XO code style](https://img.shields.io/badge/code_style-XO-5ed9c7.svg)](https://github.com/xojs/xo).
+  * [Tailwind CSS](https://tailwindcss.com/).
+
+* **Features**:
+
+  * **Easy Customization**: Edit the data in `components/data/*.json` without modifying the codebase.
+  * **Fully Accessible**: Follows [WAI-ARIA guidelines](https://developer.mozilla.org/en-US/docs/Learn/Accessibility/WAI-ARIA_basics).
+  * **Fully Responsive**: Looks great on all devices with the latest CSS features.
+  * **SEO Optimized**: The site is optimized for better search engine ranking.
+  * **Traffic Analytics**: Integrated with Google Analytics for tracking user traffic.
+
+---
+
+## Contents
+
+This portfolio website includes the following sections:
+
+* **About**: Details about **Riad Ahmed Anonto**, including academic background, research interests, and personal experiences.
+* **Research Experience**: A detailed overview of research works, including ongoing and completed projects, with supervisors, descriptions, and links to relevant papers.
+* **Publications**: List of **Riad's** research papers and publications with links to the respective papers.
+* **Projects**: An overview of the key technical and academic projects, including links to the project repositories.
+* **Achievements & Awards**: A collection of awards, scholarships, and recognitions that **Riad** has received.
+* **Skills**: A showcase of **Riad's** technical and academic skills, including programming languages, tools, frameworks, and libraries.
+* **Leadership**: Details about **Riad's** leadership roles in student organizations and activities.
+
+---
 
 ## Development
 
-##### Install Node and NPM by NVM
-- For MacOS, `brew install NVM` or [install by script](https://github.com/nvm-sh/nvm?tab=readme-ov-file#installing-and-updating) (any OS)
-- Then `nvm install 20` installs Node.js v20; it comes with npm.
+### Install Node and NPM using NVM
 
-##### Run locally
+1. **Install NVM** (Node Version Manager):
 
-```bash
-cd NextJSAcademicTheme/
-# Install dependencies
-npm install
-# Run in development mode
-npm run dev
-# Build for production
-npm run build
+   * For **MacOS**: `brew install nvm`
+   * For **other OS**: [Install using script](https://github.com/nvm-sh/nvm?tab=readme-ov-file#installing-and-updating).
 
-```
+2. **Install Node.js v20** (or desired version):
 
-##### Customize your info
-- in components/data/personalInfo.json
-- in components/data/publications.json
-- in components/data/projects.json
-- in components/data/teaching.json
-- in .env
-- in public/cv.pdf
+   ```bash
+   nvm install 20
+   ```
 
+   This will install **Node.js v20**, which includes **npm**.
 
-##### Deploy on Vercel
-- Option 1: deploy on Vercel via [Vercel cli](https://vercel.com/docs/cli)
+---
 
-```bash
-npm i -g vercel
-# preview
-vercel
-# production
-vercel --prod
-```
+### Running Locally
 
-- Option 2: push to your own Github repo then [connect it to Vercel](https://vercel.com/docs/deployments/git#deploying-a-git-repository) (CI/CD, i.e. every new commit to Github will reflect on Vercel automatically.)
+1. **Clone the repository** and navigate into the project directory:
 
+   ```bash
+   cd RiadAhmedAnontoAcademicPortfolio/
+   ```
 
-- After successful deployment on Vercel, it should be alive on `yourwebname.vercel.app` online. To use your own **domain name**, config the settings on Vercel [here](https://vercel.com/docs/projects/domains/add-a-domain#verify-domain-access). 
+2. **Install dependencies**:
 
-##### [Optional] Track your web traffic by connecting to [Google Analytics](https://analytics.google.com/analytics/academy/course/6)
-- Simply add your project tracking code, e.g. G-38LNZ3XXXX, in `.env`.
+   ```bash
+   npm install
+   ```
+
+3. **Run in development mode**:
+
+   ```bash
+   npm run dev
+   ```
+
+4. **Build for production**:
+
+   ```bash
+   npm run build
+   ```
+
+---
+
+### Customize Your Info
+
+Edit the following files to update your personal information:
+
+* `components/data/personalInfo.json`
+* `components/data/publications.json`
+* `components/data/projects.json`
+* `components/data/teaching.json`
+* `.env` (for environment variables)
+* `public/cv.pdf`
+
+---
+
+### Deploying on Vercel
+
+**Option 1**: Deploy via the [Vercel CLI](https://vercel.com/docs/cli).
+
+1. Install the Vercel CLI globally:
+
+   ```bash
+   npm i -g vercel
+   ```
+
+2. **Preview** deployment:
+
+   ```bash
+   vercel
+   ```
+
+3. **Production** deployment:
+
+   ```bash
+   vercel --prod
+   ```
+
+**Option 2**: Push to your GitHub repository and [connect it to Vercel](https://vercel.com/docs/deployments/git#deploying-a-git-repository). This will enable **CI/CD**, where every commit pushed to GitHub will automatically deploy to Vercel.
+
+Once successfully deployed, the site will be live at `yourwebname.vercel.app`. To use your custom domain, configure it on Vercel [here](https://vercel.com/docs/projects/domains/add-a-domain#verify-domain-access).
+
+---
+
+### Optional: Connect Google Analytics for Traffic Tracking
+
+1. Create a Google Analytics account at [Google Analytics](https://analytics.google.com/analytics/academy/course/6).
+2. Add your **Tracking ID** (e.g., `G-38LNZ3XXXX`) to the `.env` file.
+
+---
 
 ## Acknowledgments
 
-- Inspired by [https://kepinski.ch/](https://github.com/xxczaki/site)
+* Inspired by [https://kepinski.ch/](https://github.com/xxczaki/site).
+
+---
 
 ### License
 
-Code released under [WTFPL](http://www.wtfpl.net/)
+This project is licensed under the [WTFPL](http://www.wtfpl.net/).
