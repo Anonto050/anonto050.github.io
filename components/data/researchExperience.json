@@ -3,7 +3,7 @@
     {
       "title": "Leakage at the Boundary: Latent Space Prompt Interpolation Attacks on Public T2I Models",
       "supervisors": [
-        { "name": "Dr. Md. Rizwan Parvez", "url": "https://rizwan09.github.io" }
+        { "name": "Dr. Md. Rizwan Parvez (QCRI)", "url": "https://rizwan09.github.io" }
       ],
       "venue": "Generative Safety / Diffusion",
       "status": "Ongoing Research",
@@ -28,7 +28,9 @@
       "venue": "ACL 2026 (manuscript)",
       "status": "Will be Submitted",
       "description": "Defined semantic confusion—local contradictions where a prompt is rejected while a near-identical neighbor is accepted. Introduced ParaGuard (~10k prompts) with controlled paraphrases to form tight semantic neighborhoods. Proposed token-level CI/CR/CD metrics that compare each refusal to FAISS-retrieved accepted neighbors using token drift, probability shift, and perplexity contrast—going beyond prompt-embedding cosine. Cohort-level analysis across Llama, Mistral, Qwen, and GPT families (multiple guards) shows FRR alone isn’t sufficient: systems can match FRR yet have very different confusion profiles, with our metrics exposing where and why contradictions spike.",
-      "links": []
+      "links": [
+        { "name": "[paper]", "url": "https://arxiv.org/abs/2512.01037" }
+      ]
     },
     {
       "title": "Undergraduate Thesis: Identifying and Addressing User-level Security Concerns in Smart Homes Utilizing “Smaller” LLMs",

@@ -44,5 +44,22 @@
     "links": [
       { "name": "[GitHub]", "url": "https://github.com/Anonto050/vaxhub" }
     ]
+  },
+   {
+    "title": "Compiler",
+    "subtitle": "A mini C compiler with Flex/Bison and 8086 IR",
+    "img": "/images/projects/compiler.png",
+    "tech": ["C/C++", "Flex (Lex)", "Bison (Yacc)", "8086 Assembly"],
+    "description": "Course project implementing a C subset compiler with lexical, syntax, and semantic analysis, plus intermediate code generation.",
+    "bullets": [
+      "Symbol table with scoped lookups; robust identifier management.",
+      "Lexer in Flex and parser in Bison with precedence/associativity.",
+      "Semantic checks: typing, conversions, array bounds, function params.",
+      "Intermediate code generation targeting 8086; stack-based evaluation.",
+      "Error recovery rules and optional backpatching support."
+    ],
+    "links": [
+      { "name": "[GitHub]", "url": "https://github.com/Anonto050/CSE-310-Compiler" }
+    ]
   }
 ]

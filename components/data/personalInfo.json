@@ -26,7 +26,7 @@
         "email": "riadahmedanonto355@gmail.com",
         "interest": "Machine Learning, AI, Cybersecurity, and Privacy"
     },
-    "workExperience": [
+  "workExperience": [
     {
       "companyName": "Therap BD Ltd.",
       "link": "https://www.therapbd.com/",
@@ -34,9 +34,10 @@
       "startDate": "April 2025",
       "endDate": "Present",
       "location": "Dhaka, Bangladesh",
-      "responsibilities": "Worked on the auth server, addressing core security issues, improving platform-wide message queues, and enhancing scalability."
+      "responsibilities": "Helped build and maintain a standalone Auth Server; addressed core security issues and vulnerabilities; implemented passkey-based authentication with replay-attack protections and redesigned application-wide RBAC; improved platform-wide message queues and distributed caching to enhance scalability and reduce latency."
     }
-],
+  ],
+
     "education": [
     {
       "name": "Bangladesh University of Engineering and Technology (BUET)",
