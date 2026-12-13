@@ -1,12 +1,11 @@
 {
     "name": "Riad Ahmed Anonto",
-    "domain": "https://riad-anonto.vercel.app/",
-    "copyright": "riad-anonto.me",
+    "domain": "https://anonto050.github.io/",
+    "copyright": "Riad Ahmed Anonto",
     "socialMedia": {
-        "Twitter": "https://twitter.com/",
         "LinkedIn": "https://www.linkedin.com/in/riad-ahmed-anonto/",
         "GoogleScholar": "https://scholar.google.com/citations?user=5d3bDoAAAAAJ",
-        "GitHub": "https://github.com/anonto050",
+        "GitHub": "https://github.com/Anonto050",
         "Mail": "mailto:riadahmedanonto355@gmail.com"
     },
     "about": {
@@ -26,53 +25,52 @@
         "email": "riadahmedanonto355@gmail.com",
         "interest": "Machine Learning, AI, Cybersecurity, and Privacy"
     },
-  "workExperience": [
-    {
-      "companyName": "Therap BD Ltd.",
-      "link": "https://www.therapbd.com/",
-      "jobTitle": "Associate Software Engineer",
-      "startDate": "April 2025",
-      "endDate": "Present",
-      "location": "Dhaka, Bangladesh",
-      "responsibilities": "Helped build and maintain a standalone Auth Server; addressed core security issues and vulnerabilities; implemented passkey-based authentication with replay-attack protections and redesigned application-wide RBAC; improved platform-wide message queues and distributed caching to enhance scalability and reduce latency."
-    }
-  ],
-
+    "workExperience": [
+        {
+            "companyName": "Therap BD Ltd.",
+            "link": "https://www.therapbd.com/",
+            "jobTitle": "Associate Software Engineer",
+            "startDate": "April 2025",
+            "endDate": "Present",
+            "location": "Dhaka, Bangladesh",
+            "responsibilities": "Helped build and maintain a standalone Auth Server; addressed core security issues and vulnerabilities; implemented passkey-based authentication with replay-attack protections and redesigned application-wide RBAC; improved platform-wide message queues and distributed caching to enhance scalability and reduce latency."
+        }
+    ],
     "education": [
-    {
-      "name": "Bangladesh University of Engineering and Technology (BUET)",
-      "link": "https://www.buet.ac.bd",
-      "cgpa": "3.83/4.0",
-      "startDate": "February 2020",
-      "endDate": "March 2025",
-      "notableCourses": "Computer Security, Machine Learning, Artificial Intelligence, Data Structures and Algorithms, Software Engineering, Object Oriented Programming, Computer Networks"
-    },
-    {
-      "name": "Notre Dame College",
-      "link": "https://ndc.edu.bd",
-      "startDate": "2017",
-      "endDate": "2019",
-      "notableCourses": "Physics, Mathematics, Computer Science"
-    }
-  ],
-  "news": [
-    {
-      "date": "August, 2025",
-      "update": "Undergraduate Thesis titled 'Identifying and Addressing User-Level Security Issues in Smart Homes Using Smaller LLMs' published at the 2025 Privacy, Security, and Trust (PST 2025) conference. The paper was accepted with an acceptance rate of 26%.",
-      "link": "https://pstnet.ca/pst2025/acceptedpapers.html",
-      "linkText": "Read More"
-    },
-    {
-      "date": "February, 2025",
-      "update": "First runners up in the IEEE Signal Processing Cup 2025. Team Straw Hats defeated over 100 teams from around the world at the DFWild Cup in deepfake detection.",
-      "link": "https://2025.ieeeicassp.org/sp-cup",
-      "linkText": "View Results"
-    },
-    {
-      "date": "December, 2024",
-      "update": "Recipient of the Richard E. Merwin Award for exceptional academic and professional potential.",
-      "link": "https://www.computer.org/volunteering/awards/scholarships/merwin/merwin-winners",
-      "linkText": "Award Details"
-    }
-  ]
+        {
+            "name": "Bangladesh University of Engineering and Technology (BUET)",
+            "link": "https://www.buet.ac.bd",
+            "cgpa": "3.83/4.0",
+            "startDate": "February 2020",
+            "endDate": "March 2025",
+            "notableCourses": "Computer Security, Machine Learning, Artificial Intelligence, Data Structures and Algorithms, Software Engineering, Object Oriented Programming, Computer Networks"
+        },
+        {
+            "name": "Notre Dame College",
+            "link": "https://ndc.edu.bd",
+            "startDate": "2017",
+            "endDate": "2019",
+            "notableCourses": "Physics, Mathematics, Computer Science"
+        }
+    ],
+    "news": [
+        {
+            "date": "August, 2025",
+            "update": "Undergraduate Thesis titled 'Identifying and Addressing User-Level Security Issues in Smart Homes Using Smaller LLMs' published at the 2025 Privacy, Security, and Trust (PST 2025) conference. The paper was accepted with an acceptance rate of 26%.",
+            "link": "https://pstnet.ca/pst2025/acceptedpapers.html",
+            "linkText": "Read More"
+        },
+        {
+            "date": "February, 2025",
+            "update": "First runners up in the IEEE Signal Processing Cup 2025. Team Straw Hats defeated over 100 teams from around the world at the DFWild Cup in deepfake detection.",
+            "link": "https://2025.ieeeicassp.org/sp-cup",
+            "linkText": "View Results"
+        },
+        {
+            "date": "December, 2024",
+            "update": "Recipient of the Richard E. Merwin Award for exceptional academic and professional potential.",
+            "link": "https://www.computer.org/volunteering/awards/scholarships/merwin/merwin-winners",
+            "linkText": "Award Details"
+        }
+    ]
 }

@@ -3,7 +3,10 @@
     {
       "title": "Leakage at the Boundary: Latent Space Prompt Interpolation Attacks on Public T2I Models",
       "supervisors": [
-        { "name": "Dr. Md. Rizwan Parvez (QCRI)", "url": "https://rizwan09.github.io" }
+        {
+          "name": "Dr. Md. Rizwan Parvez (QCRI)",
+          "url": "https://rizwan09.github.io"
+        }
       ],
       "venue": "Generative Safety / Diffusion",
       "status": "Ongoing Research",
@@ -17,58 +20,6 @@
       "status": "Ongoing Research",
       "description": "Training-free, inference-time defense that performs visual backtranslation and checks latent drift + patch alignment to detect/mitigate adversarial inputs for CLIP/LLaVA/Flamingo; reporting ASR reduction, clean/robust accuracy, AUROC, and latency.",
       "links": []
-    }
-  ],
-  "completed": [
-    {
-      "title": "When Safety Blocks Sense: Measuring Semantic Confusion in LLM Refusals",
-      "supervisors": [
-        { "name": "Dr. Ch. Md. Rakin Haider", "url": "https://cse.buet.ac.bd/faculty/faculty_detail/rakinhaider" }
-      ],
-      "venue": "ACL 2026 (manuscript)",
-      "status": "Will be Submitted",
-      "description": "Defined semantic confusion—local contradictions where a prompt is rejected while a near-identical neighbor is accepted. Introduced ParaGuard (~10k prompts) with controlled paraphrases to form tight semantic neighborhoods. Proposed token-level CI/CR/CD metrics that compare each refusal to FAISS-retrieved accepted neighbors using token drift, probability shift, and perplexity contrast—going beyond prompt-embedding cosine. Cohort-level analysis across Llama, Mistral, Qwen, and GPT families (multiple guards) shows FRR alone isn’t sufficient: systems can match FRR yet have very different confusion profiles, with our metrics exposing where and why contradictions spike.",
-      "links": [
-        { "name": "[paper]", "url": "https://arxiv.org/abs/2512.01037" }
-      ]
-    },
-    {
-      "title": "Undergraduate Thesis: Identifying and Addressing User-level Security Concerns in Smart Homes Utilizing “Smaller” LLMs",
-      "supervisors": [
-        { "name": "Dr. Md. Shohrab Hossain", "url": "https://mshohrabhossain.buet.ac.bd" },
-        { "name": "Dr. Suryadipta Majumdar", "url": "https://users.encs.concordia.ca/~majumdar" }
-      ],
-      "venue": "Privacy, Security and Trust (PST) 2025",
-      "status": "Accepted",
-      "acceptance": "Acceptance Rate: 26%",
-      "description": "Built a dataset of real-world user concerns around smart-home IoT from public forums. Fine-tuned T5/Flan-T5 for targeted QA, achieving 89.77% validation improvement in domain-specific answering. Applied LDA to surface prevalent concerns and used synthetic data to enrich coverage.",
-      "links": [
-        { "name": "[paper]", "url": "https://arxiv.org/abs/2509.19485" }
-      ]
-    },
-    {
-      "title": "DFCon: Attention-Driven Supervised Contrastive Learning for Robust Deepfake Detection (1st Runners Up, IEEE Signal Processing Cup 2025)",
-      "supervisors": [
-        { "name": "Dr. Mohammad Saifur Rahman", "url": "https://scholar.google.com/citations?user=9d52x-cAAAAJ&hl=en" }
-      ],
-      "venue": "ICASSP 2026",
-      "status": "Under Review",
-      "description": "Trained on eight DeepFakeBench datasets with additional synthetic data via diffusion/GAN/VAE. Fine-tuned MaxViT, CoAtNet, and EVA-02 with supervised contrastive + focal loss. Multi-stage pipeline (backbone → classifier → majority vote) achieved 95.83% validation accuracy and handled class imbalance.",
-      "links": [
-        { "name": "[paper]", "url": "https://arxiv.org/abs/2501.16704" }
-      ]
-    },
-    {
-      "title": "Align Where the Words Look: Cross-Attention-Guided Patch Alignment with Contrastive and Transport Regularization for Bengali Captioning",
-      "supervisors": [
-        { "name": "Dr. Mohammad Saifur Rahman", "url": "https://scholar.google.com/citations?user=9d52x-cAAAAJ&hl=en" }
-      ],
-      "venue": "ICPR 2026",
-      "status": "Will be Submitted",
-      "description": "Compute-aware pipeline with a frozen MaxViT encoder and an mBART-50 Bengali-native decoder bridged by a lightweight linear+LayerNorm. Introduces PAL (patch alignment), InfoNCE, and Sinkhorn OT. Builds an EN–BN corpus plus 110k bilingual-prompted synthetic images; achieves strong low-resource Bengali captioning (BLEU-4 12.29, METEOR 27.98, BERTScore-F1 71.20) with 41% domain-gap reduction on single-GPU training.",
-      "links": [
-        { "name": "[paper]", "url": "https://arxiv.org/abs/2509.18369" }
-      ]
     }
   ]
 }

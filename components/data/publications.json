@@ -1,35 +1,48 @@
 [
   {
-    "author": "Riad Ahmed Anonto, Dr. Md. Shohrab Hossain, Dr. Suryadipta Majumdar",
-    "title": "Identifying and Addressing User-Level Security Concerns in Smart Homes Using Smaller LLMs",
-    "conference": "Accepted at PST 2025 (Acceptance Rate: 26%)",
-    "links": [
-      {
-        "url": "https://arxiv.org/abs/2509.19485",
-        "name": "[Paper]"
-      }
-    ]
+    "id": "C1",
+    "short": "Refusal confusion",
+    "title": "How Semantically Stable Are LLM Refusals? Measuring Confusion in Local Safety Boundaries",
+    "authors": ["Riad Ahmed Anonto", "Md Labid Al Nahiyan", "Md Tanvir Hassan"],
+    "venue": "IEEE DSAA 2026",
+    "status": "Accepted",
+    "theme": "safety",
+    "tldr": "LLMs often refuse a prompt but accept a near-identical paraphrase. We build ParaGuard (~10k controlled paraphrases) and token-level metrics that show models with the same false-refusal rate can have very different confusion profiles.",
+    "links": [{ "name": "Paper", "url": "https://arxiv.org/abs/2512.01037" }]
   },
   {
-    "author": "Riad Ahmed Anonto, Dr. Mohammad Saifur Rahman",
-    "title": "DFCon: Attention-Driven Supervised Contrastive Learning for Robust Deepfake Detection (1st Runners Up, IEEE Signal Processing Cup 2025)",
-    "conference": "Under Review at ICASSP 2026",
-    "links": [
-      {
-        "url": "https://arxiv.org/abs/2501.16704",
-        "name": "[Paper]"
-      }
-    ]
-  },
-  {
-    "author": "Riad Ahmed Anonto, Dr. Mohammad Saifur Rahman",
+    "id": "C2",
+    "short": "Bengali captioning",
     "title": "Align Where the Words Look: Cross-Attention-Guided Patch Alignment with Contrastive and Transport Regularization for Bengali Captioning",
-    "conference": "Under Review at WACV 2026",
-    "links": [
-      {
-        "url": "https://arxiv.org/abs/2509.18369",
-        "name": "[Paper]"
-      }
-    ]
+    "authors": ["Riad Ahmed Anonto", "Sardar Md. Saffat Zabin", "M. Saifur Rahman"],
+    "venue": "PRICAI 2026",
+    "status": "Accepted",
+    "theme": "vision",
+    "tldr": "A compute-aware Bengali captioner (frozen MaxViT + mBART-50) trained with patch-alignment, InfoNCE and optimal-transport losses plus 110k synthetic images, narrowing the real–synthetic gap by 41% on a single GPU.",
+    "links": [{ "name": "Paper", "url": "https://arxiv.org/abs/2509.18369" }]
+  },
+  {
+    "id": "C3",
+    "short": "Smart-home LLMs",
+    "title": "Identifying and Addressing User-level Security Concerns in Smart Homes Using “Smaller” LLMs",
+    "authors": ["Hafijul Hoque Chowdhury", "Riad Ahmed Anonto", "Sourov Jajodia", "Suryadipta Majumdar", "Md. Shohrab Hossain"],
+    "venue": "PST 2025",
+    "note": "26% acceptance rate",
+    "status": "Accepted",
+    "theme": "security",
+    "tldr": "A dataset of real users' smart-home security questions from public forums, and fine-tuned small language models (T5 / Flan-T5) that answer them well enough to run cheaply.",
+    "links": [{ "name": "Paper", "url": "https://arxiv.org/abs/2509.19485" }]
+  },
+  {
+    "id": "T1",
+    "short": "DFCon",
+    "title": "DFCon: Attention-Driven Supervised Contrastive Learning for Robust Deepfake Detection",
+    "authors": ["MD Sadik Hossain Shanto", "Mahir Labib Dihan", "Souvik Ghosh", "Riad Ahmed Anonto", "et al.", "M. Saifur Rahman"],
+    "venue": "IEEE SP Cup 2025",
+    "note": "1st Runner-Up",
+    "status": "Technical report",
+    "theme": "security",
+    "tldr": "Supervised-contrastive training of MaxViT, CoAtNet and EVA-02 backbones on eight DeepFakeBench datasets plus generated fakes; a majority-vote ensemble reaches 95.83% validation accuracy.",
+    "links": [{ "name": "Paper", "url": "https://arxiv.org/abs/2501.16704" }]
   }
 ]

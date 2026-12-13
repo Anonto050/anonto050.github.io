@@ -1,6 +1,6 @@
 # **Riad Ahmed Anonto's Academic Portfolio Website**
 
-## [Demo 🔗](https://anonto-riad.vercel.app/)
+## [Live site 🔗](https://anonto050.github.io/academic-portfolio/)
 
 > A personal academic portfolio website for **Riad Ahmed Anonto**, built with **Tailwind CSS** and **Next.js**. Focused on **performance**, **accessibility (a11y)**, and **privacy** 🚀.
 
@@ -10,7 +10,7 @@
 
 * **Built with**:
 
-  * [Next.js](https://nextjs.org/) – recommended for **Vercel** hosting (free tier available).
+  * [Next.js](https://nextjs.org/), exported as a static site and hosted on **GitHub Pages**.
   * Written in [TypeScript](https://nextjs.org/docs/pages/building-your-application/configuring/typescript) [![XO code style](https://img.shields.io/badge/code_style-XO-5ed9c7.svg)](https://github.com/xojs/xo).
   * [Tailwind CSS](https://tailwindcss.com/).
 
@@ -92,37 +92,23 @@ Edit the following files to update your personal information:
 * `components/data/personalInfo.json`
 * `components/data/publications.json`
 * `components/data/projects.json`
-* `components/data/teaching.json`
+* `components/data/researchExperience.json` (ongoing projects)
+* `components/data/awards.json`, `leadership.json`, `skills.json`
 * `.env` (for environment variables)
 * `public/cv.pdf`
 
 ---
 
-### Deploying on Vercel
+### Deploying on GitHub Pages
 
-**Option 1**: Deploy via the [Vercel CLI](https://vercel.com/docs/cli).
+Every push to `main` builds the site and publishes it with GitHub Actions (`.github/workflows/deploy.yml`).
 
-1. Install the Vercel CLI globally:
+One-time setup: in the repository on GitHub, open **Settings → Pages** and set **Source** to **GitHub Actions**.
 
-   ```bash
-   npm i -g vercel
-   ```
+* If the repository is named `academic-portfolio`, the site is served at `https://anonto050.github.io/academic-portfolio/`.
+* If it is renamed to `anonto050.github.io`, the site is served at `https://anonto050.github.io/`.
 
-2. **Preview** deployment:
-
-   ```bash
-   vercel
-   ```
-
-3. **Production** deployment:
-
-   ```bash
-   vercel --prod
-   ```
-
-**Option 2**: Push to your GitHub repository and [connect it to Vercel](https://vercel.com/docs/deployments/git#deploying-a-git-repository). This will enable **CI/CD**, where every commit pushed to GitHub will automatically deploy to Vercel.
-
-Once successfully deployed, the site will be live at `yourwebname.vercel.app`. To use your custom domain, configure it on Vercel [here](https://vercel.com/docs/projects/domains/add-a-domain#verify-domain-access).
+The workflow detects which one it is and sets the base path automatically. To preview the exported site locally, run `npm run build` and serve the `out/` folder.
 
 ---
 

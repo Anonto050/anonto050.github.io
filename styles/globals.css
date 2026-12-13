@@ -1,0 +1,111 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Black-and-white palette with one quiet accent. Values are "r g b" so
+   Tailwind can apply opacity (bg-ink/10 etc.). */
+:root {
+	--paper: 255 255 255;
+	--ink: 23 23 26;
+	--muted: 110 110 118;
+	--line: 229 229 233;
+	--chip: 244 244 246;
+	--accent: 37 99 135;
+	color-scheme: light;
+}
+
+.dark {
+	--paper: 12 12 14;
+	--ink: 236 236 239;
+	--muted: 152 152 160;
+	--line: 40 40 46;
+	--chip: 28 28 32;
+	--accent: 125 190 222;
+	color-scheme: dark;
+}
+
+@layer base {
+	html {
+		scroll-behavior: smooth;
+		scroll-padding-top: 5rem;
+	}
+
+	body {
+		@apply bg-paper text-ink font-sans antialiased;
+		transition: background-color 0.25s ease, color 0.25s ease;
+	}
+
+	::selection {
+		background: rgb(var(--accent) / 0.25);
+	}
+}
+
+@layer components {
+	/* Quiet underlined link, like an academic page */
+	.link {
+		@apply underline decoration-line decoration-1 underline-offset-[3px] transition-colors;
+	}
+
+	.link:hover {
+		@apply decoration-accent text-accent;
+	}
+
+	.section-title {
+		@apply font-serif text-3xl md:text-[2.15rem] font-normal tracking-tight text-ink;
+	}
+
+	.section-sub {
+		@apply mt-2 text-[15px] text-muted;
+	}
+
+	.chip {
+		@apply inline-flex items-center rounded-md bg-chip px-2 py-0.5 text-[11.5px] font-medium text-ink/80;
+	}
+
+	.chip-accent {
+		@apply inline-flex items-center rounded-md bg-accent/10 px-2 py-0.5 text-[11.5px] font-semibold text-accent;
+	}
+
+	/* Doodles: drawn with the text colour so they flip with the theme */
+	.doodle {
+		@apply text-ink;
+	}
+
+	.doodle .fill-paper {
+		fill: rgb(var(--paper));
+	}
+
+	.doodle .fill-ink {
+		fill: rgb(var(--ink));
+	}
+
+	.doodle .fill-accent {
+		fill: rgb(var(--accent) / 0.18);
+	}
+
+	.doodle .stroke-accent {
+		stroke: rgb(var(--accent));
+	}
+
+	.doodle text {
+		font-family: var(--font-hand), 'Comic Sans MS', cursive;
+		fill: rgb(var(--ink));
+	}
+}
+
+/* Little wobble for doodles on hover */
+@keyframes wobble {
+	0%, 100% { transform: rotate(0deg); }
+	25% { transform: rotate(-1.2deg); }
+	75% { transform: rotate(1.2deg); }
+}
+
+.doodle-card:hover .doodle {
+	animation: wobble 0.6s ease-in-out;
+	transform-origin: 50% 90%;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	html { scroll-behavior: auto; }
+	.doodle-card:hover .doodle { animation: none; }
+}

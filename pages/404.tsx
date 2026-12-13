@@ -1,42 +1,14 @@
-import {NextPage} from 'next';
+import Link from 'next/link';
+import {Container} from '../components/Layout';
+import {LostDoodle} from '../components/Doodles';
 
-const FourOFour: NextPage<unknown> = () => (
-	<section className="grid gap-12">
-		<h2 className="text-2xl font-bold">404: Page cannot be found.</h2>
-		{/*<p>
-	        \          SORRY            /
-	         \                         /
-	          \    This page does     /
-	           ]   not exist yet.    [    ,'|
-	           ]                     [   /  |
-	           ]___               ___[ ,'   |
-	           ]  ]\             /[  [ |:   |
-	           ]  ] \           / [  [ |:   |
-	           ]  ]  ]         [  [  [ |:   |
-	           ]  ]  ]__     __[  [  [ |:   |
-	           ]  ]  ] ]\ _ /[ [  [  [ |:   |
-	           ]  ]  ] ] (#) [ [  [  [ :===='
-	           ]  ]  ]_].nHn.[_[  [  [
-	           ]  ]  ]  HHHHH. [  [  [
-	           ]  ] /   `HH("N  \ [  [
-	           ]__]/     HHH  "  \[__[
-	           ]         NNN         [
-	           ]         N/"         [
-	           ]         N H         [
-	          /          N            \
-	         /           q,            \
-	        /                           \
-        </p>*/}
-		<blockquote
-			className="italic m-0 pl-4 border-l-4 border-gray-400 grid gap-5"
-			cite="https://www.opensourceshakespeare.org/views/plays/play_view.php?WorkID=henry6p3&Act=3&Scene=3&Scope=scene"
-		>
-			<p>hi</p>
-			<footer>
-				— P
-			</footer>
-		</blockquote>
-	</section>
+const NotFound = (): JSX.Element => (
+	<Container className="flex flex-col items-center py-24 text-center">
+		<LostDoodle className="doodle w-64"/>
+		<h1 className="mt-6 font-serif text-4xl">This page wandered off.</h1>
+		<p className="mt-3 text-muted">The link may be old, or the page has moved.</p>
+		<Link href="/" className="link mt-6">Back to the homepage</Link>
+	</Container>
 );
 
-export default FourOFour;
+export default NotFound;

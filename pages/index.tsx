@@ -1,35 +1,20 @@
-import { useState, useEffect } from 'react';
-
+import Hero from '../components/Hero';
 import About from '../components/About';
-import Education from '../components/Education';
-import WorkExperience from '../components/WorkExperience';
+import Research from '../components/Research';
+import Publications from '../components/Publications';
 import News from '../components/News';
-import ResearchExperience from '../components/ResearchExperience';
-import Achievements from '../components/Achievements';
-import Leadership from '../components/Leadership';
-import Skills from '../components/Skills';
+import {Experience, Honors} from '../components/Background';
 
-const Index = () => {
-  const [mounted, setMounted] = useState(false);
-
-  useEffect(() => {
-    setMounted(true);
-  }, []);
-
-  if (!mounted) return null;
-
-  return (
-    <>
-      <About />
-      <News />
-      <ResearchExperience />
-      <WorkExperience />
-      <Education />
-      <Achievements />
-      <Leadership />
-      <Skills />
-    </>
-  );
-};
+const Index = (): JSX.Element => (
+	<>
+		<Hero/>
+		<About/>
+		<Research/>
+		<Publications/>
+		<News/>
+		<Experience/>
+		<Honors/>
+	</>
+);
 
 export default Index;

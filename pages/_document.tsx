@@ -1,25 +1,18 @@
-import Document, {Html, Head, Main, NextScript, DocumentContext} from 'next/document';
+import {Html, Head, Main, NextScript} from 'next/document';
+import {asset} from '../utils/asset';
 
-export default class MyDocument extends Document {
-	static async getInitialProps(ctx: DocumentContext) {
-		const initialProps = await Document.getInitialProps(ctx);
-        return { ...initialProps };
-	}
-
-	render(): JSX.Element {
-		return (
-			<Html lang="en">
-				<Head>
-					<meta charSet="utf-8"/>
-					<meta name="apple-mobile-web-app-capable" content="yes"/>
-					<link rel="apple-touch-icon" href="/favicon/apple-touch-icon.png"/>
-					<link rel="manifest" href="/site.webmanifest"/>
-				</Head>
-				<body className="items-center justify-center bg-white dark:bg-black text-black dark:text-white font-sans text-lg">
-					<Main/>
-					<NextScript/>
-				</body>
-			</Html>
-		);
-	}
+export default function Document(): JSX.Element {
+	return (
+		<Html lang="en" suppressHydrationWarning>
+			<Head>
+				<meta charSet="utf-8"/>
+				<link rel="apple-touch-icon" href={asset('/favicon/apple-touch-icon.png')}/>
+				<link rel="manifest" href={asset('/site.webmanifest')}/>
+			</Head>
+			<body>
+				<Main/>
+				<NextScript/>
+			</body>
+		</Html>
+	);
 }
