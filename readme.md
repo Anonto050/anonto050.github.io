@@ -1,6 +1,6 @@
 # **Riad Ahmed Anonto's Academic Portfolio Website**
 
-## [Live site 🔗](https://anonto050.github.io/academic-portfolio/)
+## [Live site 🔗](https://anonto050.github.io/)
 
 > A personal academic portfolio website for **Riad Ahmed Anonto**, built with **Tailwind CSS** and **Next.js**. Focused on **performance**, **accessibility (a11y)**, and **privacy** 🚀.
 
